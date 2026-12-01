@@ -7,8 +7,7 @@ info:
     de productores de Mosquera. Permite consultar el catálogo, reservar sin cruces
     de horario y cancelar reservas.
 servers:
-  servers:
-  - url: https://onrender.com
+  - url: https://https://agroturno.onrender.com/
     description: Servidor en producción (Render)
   - url: http://localhost:3000/api
     description: Servidor local
